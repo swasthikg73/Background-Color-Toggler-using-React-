@@ -14,7 +14,7 @@ function App() {
       <div
         className="h-screen w-screen duration-200"
         style={{ backgroundColor: color }}>
-        <div className="fixed flex flex-wrap justify-center bottom-16 inset-x-0 px-2">
+        <div className="fixed flex flex-wrap justify-center bottom-15 inset-x-0 px-2">
           <div className="bg-gray-300 rounded-2xl flex items-center justify-between p-2 gap-10">
             <button
               className="outline-none px-5 py-1 rounded-2xl bg-red-500 cursor-pointer"
